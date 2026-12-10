@@ -1,7 +1,7 @@
 {
   "dealership": "Courtenay Mazda",
-  "generated_at": "2026-11-18T19:50:55",
-  "vehicle_count": 119,
+  "generated_at": "2026-12-10T12:44:28",
+  "vehicle_count": 120,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -27,17 +27,38 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Chevrolet HHR 2009 for salein Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/b769902edb83.html",
+      "condition": "used",
+      "price": 3897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Cadillac SRX 2010 for salein Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/729dc8f624a6.html",
+      "condition": "used",
+      "price": 9897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Grand Caravan 2011 for salein Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/cd82ea412435.html",
+      "condition": "used",
+      "price": 6897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Accent 2011 for salein Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/0d5f5ad55288.html",
+      "condition": "used",
+      "price": 3897.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Nissan Frontier 2012 for salein Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/3428cb19850e.html",
       "condition": "used",
       "price": 12899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volkswagen Golf Wagon 2012 for salein Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/b3d5b300690d.html",
-      "condition": "used",
-      "price": 11899.0,
       "price_currency": "CAD"
     },
     {
@@ -48,24 +69,10 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Forte 2014 for salein Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/67dea6f99517.html",
-      "condition": "used",
-      "price": 9897.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Kia Soul 2014 for salein Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/137b888dd8fb.html",
       "condition": "used",
       "price": 7899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "GMC Sierra 1500 2015 for salein Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/b6ac3f5dc028.html",
-      "condition": "used",
-      "price": 20699.0,
       "price_currency": "CAD"
     },
     {
@@ -90,6 +97,13 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Ford Edge 2017 for salein Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/9f2ea7785c22.html",
+      "condition": "used",
+      "price": 14897.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Ford Escape 2017 for salein Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/1a3cf71aa9c5.html",
       "condition": "used",
@@ -97,24 +111,17 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Santa Fe Sport 2017 for salein Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/eca2c42e6cf1.html",
-      "condition": "used",
-      "price": 16899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford F-150 2018 for salein Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/c45d1a1990bb.html",
-      "condition": "used",
-      "price": 21999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford Flex 2018 for salein Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/01f8c1fe46fd.html",
       "condition": "used",
       "price": 10897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2018 for salein Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/222f775585b0.html",
+      "condition": "used",
+      "price": 20999.0,
       "price_currency": "CAD"
     },
     {
@@ -174,17 +181,17 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Kona Electric 2023 for salein Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/7bf9ae92d51d.html",
-      "condition": "used",
-      "price": 25899.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Hyundai Santa Fe 2023 for salein Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/c213b4aa8a96.html",
       "condition": "used",
       "price": 31699.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-5 2024 for salein Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/9419cd6945dd.html",
+      "condition": "used",
+      "price": 27899.0,
       "price_currency": "CAD"
     },
     {
@@ -198,7 +205,7 @@
       "name": "Audi Q3 2025 for salein Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/ed442a7e128f.html",
       "condition": "used",
-      "price": 32897.0,
+      "price": 31897.0,
       "price_currency": "CAD"
     },
     {
@@ -223,17 +230,17 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Venue 2025 for salein Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/024f2e340c6c.html",
+      "name": "Mazda CX-30 2025 for salein Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/2b4d929e3981.html",
       "condition": "used",
-      "price": 18897.0,
+      "price": 28999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Nissan Kicks Play 2025 for salein Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/a46503858bba.html",
+      "name": "Mazda CX-5 2025 for salein Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/549c121cfa97.html",
       "condition": "used",
-      "price": 20897.0,
+      "price": 29897.0,
       "price_currency": "CAD"
     },
     {
@@ -288,6 +295,46 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2009 Chevrolet HHR LSin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/33ac5fab2fcb.html",
+      "year": 2009,
+      "make": "Chevrolet",
+      "model": "HHR LSin Courtenay",
+      "condition": "used",
+      "price": 3897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2010 Cadillac SRX Luxury Collectionin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/5e8361d97de5.html",
+      "year": 2010,
+      "make": "Cadillac",
+      "model": "SRX Luxury Collectionin Courtenay",
+      "condition": "used",
+      "price": 9897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2011 Dodge Grand Caravan SXTin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/41ac805b3a60.html",
+      "year": 2011,
+      "make": "Dodge",
+      "model": "Grand Caravan",
+      "condition": "used",
+      "price": 6897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2011 Hyundai Accent Lin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/f2f96f3c84be.html",
+      "year": 2011,
+      "make": "Hyundai",
+      "model": "Accent",
+      "condition": "used",
+      "price": 3897.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2012 Nissan Frontier Sin Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/fc19231e5518.html",
       "year": 2012,
@@ -295,16 +342,6 @@
       "model": "Frontier",
       "condition": "used",
       "price": 12899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2012 Volkswagen Golf Wagon Comfortlinein Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/2cb919559c44.html",
-      "year": 2012,
-      "make": "Volkswagen",
-      "model": "Golf",
-      "condition": "used",
-      "price": 11899.0,
       "price_currency": "CAD"
     },
     {
@@ -318,16 +355,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Kia Forte SXin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/96f850c1592b.html",
-      "year": 2014,
-      "make": "Kia",
-      "model": "Forte",
-      "condition": "used",
-      "price": 9897.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2014 Kia Soul EXin Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/842a83becd39.html",
       "year": 2014,
@@ -335,16 +362,6 @@
       "model": "Soul",
       "condition": "used",
       "price": 7899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 GMC Sierra 1500 SLEin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/168ebe3e6dca.html",
-      "year": 2015,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 20699.0,
       "price_currency": "CAD"
     },
     {
@@ -378,6 +395,16 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2017 Ford Edge Titaniumin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/2c4c74db6d1e.html",
+      "year": 2017,
+      "make": "Ford",
+      "model": "Edge",
+      "condition": "used",
+      "price": 14897.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2017 Ford Escape SEin Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/4237be9422eb.html",
       "year": 2017,
@@ -388,36 +415,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Hyundai Santa Fe Sport Limitedin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/1e72f407d7a7.html",
-      "year": 2017,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 16899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Mazda3 GXin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/ae62fe2dce2a.html",
-      "year": 2017,
-      "make": "Mazda3",
-      "model": "GXin Courtenay",
-      "condition": "used",
-      "price": 10999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Ford F-150 Lariatin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/a9c670dfb076.html",
-      "year": 2018,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 21999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Ford Flex Limitedin Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/fc8563738ea4.html",
       "year": 2018,
@@ -425,6 +422,16 @@
       "model": "Flex",
       "condition": "used",
       "price": 10897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Jeep Wrangler Saharain Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/1aa7e685f2e6.html",
+      "year": 2018,
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 20999.0,
       "price_currency": "CAD"
     },
     {
@@ -518,16 +525,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Hyundai Kona Electric Preferredin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/c845560dca9b.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Kona Electric",
-      "condition": "used",
-      "price": 25899.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Hyundai Santa Fe Preferredin Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/5d751eb72541.html",
       "year": 2023,
@@ -535,6 +532,16 @@
       "model": "Santa Fe",
       "condition": "used",
       "price": 31699.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mazda CX-5 GSin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/962b4ce52763.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "used",
+      "price": 27899.0,
       "price_currency": "CAD"
     },
     {
@@ -568,33 +575,23 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Venue Preferredin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/3684cdd3e3be.html",
+      "name": "2025 Mazda CX-30 GXin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/3450b3588fa9.html",
       "year": 2025,
-      "make": "Hyundai",
-      "model": "Venue",
+      "make": "Mazda",
+      "model": "CX-30",
       "condition": "used",
-      "price": 18897.0,
+      "price": 28999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Venue Preferredin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/5ca6bff53e6d.html",
+      "name": "2025 Mazda CX-5 GSin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/f580076d3d00.html",
       "year": 2025,
-      "make": "Hyundai",
-      "model": "Venue",
+      "make": "Mazda",
+      "model": "CX-5",
       "condition": "used",
-      "price": 18897.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Kicks Play SVin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/620aa152cca6.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 20897.0,
+      "price": 29897.0,
       "price_currency": "CAD"
     },
     {
@@ -1085,6 +1082,16 @@
       "model": "Sport GXin Courtenay",
       "condition": "new",
       "price": 27695.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volkswagen Tiguan Comfortlinein Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/used/e137d06054e2.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 33897.0,
       "price_currency": "CAD"
     }
   ]
