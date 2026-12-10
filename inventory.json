@@ -1,7 +1,7 @@
 {
   "dealership": "Courtenay Mazda",
-  "generated_at": "2026-12-10T12:44:28",
-  "vehicle_count": 120,
+  "generated_at": "2026-12-10T13:00:20",
+  "vehicle_count": 122,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -616,32 +616,12 @@
     },
     {
       "name": "New 2026 Mazda CX-30 GTin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/905287f4586b.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "new",
-      "price": 37095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mazda CX-30 GTin Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/d343cb0cb3df.html",
       "year": 2026,
       "make": "Mazda",
       "model": "CX-30",
       "condition": "new",
       "price": 40245.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mazda CX-30 GSin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/bd60608b3284.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "new",
-      "price": 31705.0,
       "price_currency": "CAD"
     },
     {
@@ -671,7 +651,47 @@
       "make": "Mazda",
       "model": "CX-30",
       "condition": "new",
-      "price": 42145.0,
+      "price": 38995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-30 GSin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/349c9c9ababb.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 36245.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-30 GXin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/c1ed2472e2cd.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 30845.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-30 GXin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/130d29228876.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 31345.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-30 GXin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/013b4f062517.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 30845.0,
       "price_currency": "CAD"
     },
     {
@@ -681,7 +701,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 48295.0,
+      "price": 47795.0,
       "price_currency": "CAD"
     },
     {
@@ -691,7 +711,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 44995.0,
+      "price": 44495.0,
       "price_currency": "CAD"
     },
     {
@@ -711,7 +731,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 48395.0,
+      "price": 47895.0,
       "price_currency": "CAD"
     },
     {
@@ -731,7 +751,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 48395.0,
+      "price": 47895.0,
       "price_currency": "CAD"
     },
     {
@@ -751,7 +771,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 48295.0,
+      "price": 47795.0,
       "price_currency": "CAD"
     },
     {
@@ -806,26 +826,6 @@
     },
     {
       "name": "New 2026 Mazda CX-5 GSin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/0e1671b3ac88.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 38495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mazda CX-5 GSin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/80f6c0be3312.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 38495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mazda CX-5 GSin Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/7c263da4f32c.html",
       "year": 2026,
       "make": "Mazda",
@@ -865,33 +865,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Mazda CX-5 GSin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/231061d1a84b.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 40995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mazda CX-5 GSin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/842e56ee0738.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 40995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Mazda CX-5 GXin Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/6e6394797761.html",
       "year": 2026,
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 36045.0,
+      "price": 35545.0,
       "price_currency": "CAD"
     },
     {
@@ -901,27 +881,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 37845.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mazda CX-5 GTin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/d069fb39182b.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 47995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mazda CX-5 GTin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/32324ee5ced8.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 47995.0,
+      "price": 37345.0,
       "price_currency": "CAD"
     },
     {
@@ -931,7 +891,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 37345.0,
+      "price": 36845.0,
       "price_currency": "CAD"
     },
     {
@@ -985,13 +945,53 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Mazda CX-5 GSin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/8b0ab09140ba.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 40395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-5 GSin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/3727b7f09b5c.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 40395.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-5 GTin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/dc2f129b42c7.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 42995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-5 GTin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/e951b1a2c82b.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 42995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Mazda CX-70 PHEV GTin Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/120d2bcb621b.html",
       "year": 2026,
       "make": "Mazda",
       "model": "CX-70 PHEV",
       "condition": "new",
-      "price": 61145.0,
+      "price": 56995.0,
       "price_currency": "CAD"
     },
     {
@@ -1001,7 +1001,7 @@
       "make": "Mazda",
       "model": "CX-70 PHEV",
       "condition": "new",
-      "price": 61145.0,
+      "price": 56995.0,
       "price_currency": "CAD"
     },
     {
@@ -1015,33 +1015,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Mazda CX-90 PHEV GTin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/66693fe649bc.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-90 PHEV",
-      "condition": "new",
-      "price": 62895.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mazda3 GXin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/50e8690a6c38.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "GXin Courtenay",
-      "condition": "new",
-      "price": 25895.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Mazda3 Sport GSin Courtenay",
       "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/f3a3c451ebaa.html",
       "year": 2026,
       "make": "Mazda3",
       "model": "Sport GSin Courtenay",
       "condition": "new",
-      "price": 32495.0,
+      "price": 30245.0,
       "price_currency": "CAD"
     },
     {
@@ -1051,7 +1031,7 @@
       "make": "Mazda3",
       "model": "Sport GSin Courtenay",
       "condition": "new",
-      "price": 32895.0,
+      "price": 32645.0,
       "price_currency": "CAD"
     },
     {
@@ -1061,7 +1041,7 @@
       "make": "Mazda3",
       "model": "Sport GXin Courtenay",
       "condition": "new",
-      "price": 27995.0,
+      "price": 26545.0,
       "price_currency": "CAD"
     },
     {
@@ -1071,7 +1051,7 @@
       "make": "Mazda3",
       "model": "Sport GXin Courtenay",
       "condition": "new",
-      "price": 28095.0,
+      "price": 27845.0,
       "price_currency": "CAD"
     },
     {
@@ -1092,6 +1072,46 @@
       "model": "Tiguan",
       "condition": "used",
       "price": 33897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mazda CX-5 GXin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/ed83c1287c20.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 38995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mazda CX-5 GXin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/d9f08fee78e9.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 39095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mazda CX-5 GXin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/0463e9764afb.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 38595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mazda CX-5 GXin Courtenay",
+      "url": "https://willyml1979-dotcom.github.io/courtenay-mazda-mirror/new/75ba359b310f.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 38995.0,
       "price_currency": "CAD"
     }
   ]
